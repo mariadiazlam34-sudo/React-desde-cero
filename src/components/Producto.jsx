@@ -1,10 +1,10 @@
-export default function Producto() {
+export default function Producto({ nombre, descripcion, precio, categoria }) {
   return (
     <article className="producto">
-      <img src="/producto-demo.png" alt="Producto" />
-      <h2>Labial mate</h2>
-      <p>Producto para catálogo de belleza.</p>
-      <strong>$18.000</strong>
+      <p>{categoria}</p>
+      <h2>{nombre}</h2>
+      <p>{descripcion}</p>
+      <strong>${precio}</strong>
     </article>
   );
 }
